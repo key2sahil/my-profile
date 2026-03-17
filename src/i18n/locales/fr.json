@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "title": "Portefeuille.",
+    "experience": "Expérience",
+    "skills": "Compétences",
+    "domains": "Domaines"
+  },
+  "hero": {
+    "greeting": "Bonjour, je suis un Ingénieur Logiciel Senior",
+    "subtitle": "Création d'Applications d'Entreprise et Architectures Évolutives",
+    "description": "Avec 10 ans d'expérience dans les monolithes et les microservices, je conçois des solutions robustes et évolutives pour le commerce électronique, le commerce de détail, l'éducation et au-delà.",
+    "cta": "Découvrez Mon Travail"
+  },
+  "bot": {
+    "title": "Assistant IA",
+    "placeholder": "Posez-moi des questions sur mon profil...",
+    "contact": "Contactez-nous"
+  }
+}

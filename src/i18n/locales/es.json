@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "title": "Portafolio.",
+    "experience": "Experiencia",
+    "skills": "Habilidades",
+    "domains": "Dominios"
+  },
+  "hero": {
+    "greeting": "Hola, soy un Ingeniero de Software Senior",
+    "subtitle": "Creando Aplicaciones Empresariales y Arquitecturas Escalables",
+    "description": "Con 10 años de experiencia atravesando monolitos y microservicios, construyo soluciones robustas y escalables para comercio electrónico, comercio minorista, educación y más.",
+    "cta": "Explora mi Trabajo"
+  },
+  "bot": {
+    "title": "Asistente de IA",
+    "placeholder": "Pregúntame sobre mi perfil...",
+    "contact": "Contáctanos"
+  }
+}

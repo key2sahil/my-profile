@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "title": "Portfolio.",
+    "experience": "Experience",
+    "skills": "Skills",
+    "domains": "Domains"
+  },
+  "hero": {
+    "greeting": "Hi, I'm a Senior Software Engineer",
+    "subtitle": "Crafting Enterprise Applications & Scaling Architectures",
+    "description": "With 10 years of experience traversing monoliths and microservices, I build robust, scalable solutions for e-commerce, retail, education, and beyond.",
+    "cta": "Explore My Work"
+  },
+  "bot": {
+    "title": "AI Assistant",
+    "placeholder": "Ask me about my profile...",
+    "contact": "Contact Us"
+  }
+}

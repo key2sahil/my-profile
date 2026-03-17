@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "title": "Portfolio.",
+    "experience": "Ervaring",
+    "skills": "Vaardigheden",
+    "domains": "Domeinen"
+  },
+  "hero": {
+    "greeting": "Hallo, ik ben een Senior Software Engineer",
+    "subtitle": "Bedrijfsapplicaties Ontwikkelen & Architecturen Schalen",
+    "description": "Met 10 jaar ervaring in monolieten en microservices bouw ik robuuste, schaalbare oplossingen voor e-commerce, detailhandel, onderwijs en meer.",
+    "cta": "Bekijk Mijn Werk"
+  },
+  "bot": {
+    "title": "AI Assistent",
+    "placeholder": "Vraag me over mijn profiel...",
+    "contact": "Neem Contact Op"
+  }
+}
